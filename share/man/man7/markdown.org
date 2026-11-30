@@ -1,9 +1,10 @@
-* #+TITLE:manpage-template
+#+TITLE:Markdown notes
 
 * NAME
 
-Markdown notes
+Markdown notes - notes on easily forgotten markdown features
 
+* Elements
 ** DETAILS
 
 Collapsible section
