@@ -1,0 +1,59 @@
+#+TITLE:My tree-sitter Notes
+
+* NAME
+
+my-tree-sitter-notes - quick reference about the tree-sitter command and its configuration
+
+* SYNOPSIS
+
+#+begin_src shell
+tree-sitter init-config
+
+tree-sitter init
+tree-sitter generate
+tree-sitter parse FILE
+tree-sitter highlight
+#+end_src
+
+* DESCRIPTION
+
+The =tree-sitter init-config= command creates and initializes the global config
+file for tree-sitter in =~/.config/tree-sitter/config.json=
+
+Use =tree-sitter init= to initialize a project for a new parser in the current
+directory.
+
+The =tree-sitter generate= command generates the parser (a
+libtree-sitter-<name>.so) from the source files.
+
+The =tree-sitter parse FILE= produces a tree representation of the parsed file
+indicating what everything in the file was parsed as in terms of the names in
+=grammar.js=.
+
+The =tree-sitter highlight FILE= outputs =FILE= syntax highlighted according to
+the parser.
+
+* CONFIGURATION
+
+Global configuration is done in the file =~/.config/tree-sitter/config.json=.
+This file can be created and initialized with =tree-sitter init-config=.
+
+The =.theme= object is mapping from syntax element names to visual attributes.
+
+An example is
+#+begin_src js
+{
+    "parser-directories": [...],
+    "theme": {
+        "error": {
+            "color": 201,
+            "bold": true
+        },
+        "attribute": {
+            "color": 124,
+            "italic": true
+        },
+        "comment": {
+            "color": 245,
+        },
+#+end_src
