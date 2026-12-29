@@ -1,0 +1,20 @@
+#+TITLE:manpage-template
+
+* NAME
+
+sed-notes - quick reference for sed
+
+* SYNOPSIS
+
+#+begin_src shell
+sed 's/PATTERN/REPLACEMENT/'
+sed '/PATTERN/d'
+sed '/PATTERN/q'
+#+end_src
+
+* DESCRIPTION
+
+- ='s/PATTERN/REPLACEMENT/'=: The classic use of ~sed~.
+- ='/PATTERN/d'=: Delete lines matching pattern.
+- ='/PATTERN/q'=: Quit after reaching a line matching pattern.
+
