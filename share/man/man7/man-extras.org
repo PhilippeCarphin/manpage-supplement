@@ -7,9 +7,9 @@ man-extras - Extras on manpages
 * MANPATH MAP
 
 A mapping that =man= applies when looking for manpages.  This means that
-manpages for our programs become findable simply by virtue of them being in
-the PATH if the relative placement of the program and its manpage follows
-the following table:
+manpages for our programs become findable simply by virtue of the package's
+=bin= being in the =PATH= if the relative placement of the program and its
+manpage follows the following table:
 
 | PATH | manpath |
 | <X>/<Y> | <X>/share/man |
