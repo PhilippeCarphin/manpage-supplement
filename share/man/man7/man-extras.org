@@ -12,8 +12,8 @@ manpages for our programs become findable simply by virtue of the package's
 manpage follows the following table:
 
 | PATH | manpath |
-| <X>/<Y> | <X>/share/man |
-| <X>/<Y> | <X>/man |
+| <X>/bin | <X>/share/man |
+| <X>/bin | <X>/man |
 | <X>     | <X>/man |
 | <X>     | <X>/share/man |
 
